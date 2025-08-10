@@ -1,0 +1,27 @@
+<div class="container">
+@for (item of myData; track item.id){
+<mat-card class="example-card" appearance="outlined">
+  <mat-card-header>
+    <div mat-card-avatar class="example-header-image"></div>
+    <mat-card-title>{{item.name}}</mat-card-title>
+    <mat-card-subtitle>{{item.ki}}</mat-card-subtitle>
+  </mat-card-header>
+  <img mat-card-image src="{{item.image}}" alt="Photo of a Shiba Inu" (click)="navigateToDetail(item.id)">
+  <mat-card-content>
+    <p>
+      {{item.maxKi}}
+    </p>
+    <p>
+      {{item.description}}
+    </p>
+    <p>
+      {{item.affiliation}}
+    </p>
+  </mat-card-content>
+  <mat-card-actions>
+    <button mat-button>{{item.gender}}</button>
+    <button mat-button>{{item.race}}</button>
+  </mat-card-actions>
+</mat-card>
+}
+</div>

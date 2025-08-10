@@ -1,0 +1,28 @@
+<div class="container">
+  @if (this.myDetail$ | async; as myDetail) {
+    <mat-card class="example-card" appearance="outlined">
+      <mat-card-header>
+        <div mat-card-avatar class="example-header-image"></div>
+        <mat-card-title>{{myDetail.name}}</mat-card-title>
+        <mat-card-subtitle>{{myDetail.ki}}</mat-card-subtitle>
+      </mat-card-header>
+      <img mat-card-image src="{{myDetail.image}}" alt="Photo of a Shiba Inu">
+      <mat-card-content>
+        <p>
+          {{myDetail.maxKi}}
+        </p>
+        <p>
+          {{myDetail.description}}
+        </p>
+        <p>
+          {{myDetail.affiliation}}
+        </p>
+      </mat-card-content>
+      <mat-card-actions>
+        <button mat-button>{{myDetail.gender}}</button>
+        <button mat-button>{{myDetail.race}}</button>
+      </mat-card-actions>
+    </mat-card>
+  }
+  </div>
+
